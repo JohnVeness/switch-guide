@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-11T23:52:18.180Z",
+  "generatedAt": "2026-12-10T12:10:15.918Z",
   "error": null,
   "firmware": {
-    "version": "23.5.0",
-    "compatibilityVersion": "23.5",
+    "version": "23.6.0",
+    "compatibilityVersion": "23.6",
     "sourceUrl": "https://yls8.mtheall.com/ninupdates/reports.php"
   },
   "atmosphere": {
@@ -12,7 +12,7 @@
     "publishedAt": "2026-11-11T00:09:15Z",
     "supportedFirmware": "23.5.0",
     "supportedFirmwareSeries": "23.5",
-    "compatible": true
+    "compatible": false
   },
   "hekate": {
     "tag": "v6.5.5",
@@ -20,6 +20,6 @@
     "publishedAt": "2026-11-11T17:43:29Z",
     "supportedFirmware": "23.5.0",
     "supportedFirmwareSeries": "23.5",
-    "compatible": true
+    "compatible": false
   }
 }
